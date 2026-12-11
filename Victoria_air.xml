@@ -4,9 +4,9 @@
 
   ### Accounting ###
   <Menu Name="Accounting">
-    <Unit Name="Andrika Buckner" Phone1="204"/>
+    <Unit Name="Open Accounting" Phone1="204"/>
     <Unit Name="Becky Doebbler" Phone1="208"/>
-	<Unit Name="Kara Skoruppa" Phone1="205"/>
+	<Unit Name="Kara Pohl" Phone1="205"/>
   </Menu>
 
   ### Admin ###
@@ -23,7 +23,6 @@
     <Unit Name="Doug Mackey" Phone1="302"/>
     <Unit Name="Joe Ybarra" Phone1="303"/>
     <Unit Name="Josh Garza" Phone1="305"/>
-    <Unit Name="Darian Amejorado" Phone1="307"/>
 	<Unit Name="Sean Bentson" Phone1="312"/>
     <Unit Name="Doug Borden" Phone1="315"/>
 	<Unit Name="Ron Pendergrass" Phone1="317"/>
@@ -32,7 +31,7 @@
   ### Commercial ###
   <Menu Name="Commercial">
     <Unit Name="Scott Bentson" Phone1="212"/>
-    <Unit Name="Abel Gonzalez" Phone1="213"/>
+    <Unit Name="Open Extension" Phone1="213"/>
     <Unit Name="Lloyd Boedeker" Phone1="231"/>
     <Unit Name="Amanda West" Phone1="316"/>
     <Unit Name="Abel Garza" Phone1="3616490358"/>
@@ -86,7 +85,7 @@
 	  <Unit Name="Jennifer Marr" Phone1="216"/>
 	  <Unit Name="Ed Hendrix" Phone1="221"/>
 	  <Unit Name="Jonathan Chavez" Phone1="308"/>
-	  <Unit Name="Dave Slomainy" Phone1="314"/>
+	  <Unit Name="Open Extension" Phone1="314"/>
   </Menu>
 
   ###I.T.###
@@ -120,10 +119,10 @@
 		<Unit Name="Linda Mueller" Phone1="219"/>
 		<Unit Name="T.J. Mooney" Phone1="220"/>
 		<Unit Name="Brandon Sappington" Phone1="223"/>
-		<Unit Name="Martha Duran" Phone1="225"/>
+		<Unit Name="Kristen Burman" Phone1="225"/>
 		<Unit Name="Monica Carbajal" Phone1="226"/>
 		<Unit Name="Melissa Diefendorf" Phone1="227"/>
-		<Unit Name="SRLC Open" Phone1="237"/>
+		<Unit Name="Gilbert Hall" Phone1="237"/>
     </Menu>
     ### Other ###
     <Menu Name="Other">
@@ -132,8 +131,8 @@
 		<Unit Name="Plan Room" Phone1="211"/>
 		<Unit Name="Conf. Room #1" Phone1="215"/>
 		<Unit Name="Open Extension" Phone1="233"/>
-		<Unit Name="Open Extension" Phone1="238"/>
-		<Unit Name="Open Extension" Phone1="239"/>
+		<Unit Name="Ross Knowlan" Phone1="238"/>
+		<Unit Name="Stephen D Short" Phone1="239"/>
 		<Unit Name="Conf. Room ATA" Phone1="250"/>
 		<Unit Name="Open Extension" Phone1="301"/>
 		<Unit Name="Open" Phone1="304"/>
